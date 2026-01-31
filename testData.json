@@ -1,0 +1,224 @@
+[
+  {
+    "id": "Pos_Fun_0001",
+    "input": "mama gedhara yanavaa",
+    "expected": "මම ගෙදර යනවා",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0002",
+    "input": "mama school yanavaa, namuth adha vahina nisaa dhaen yanna bae kiyalaa hithenavaa.",
+    "expected": "මම school යනවා, නමුත් අද වහින නිසා දැන් යන්න බැහැ කියලා හිතෙනවා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0003",
+    "input": "meeting agenda eka: introduction, budget review, future plans kiyalaa thiyenavaa, ehema nisaa kalin prepare venna oone",
+    "expected": "meeting agenda එක: introduction, budget review, future plans කියලා තියෙනවා, එහෙම නිසා කලින් prepare වෙන්න ඕනෙ.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0004",
+    "input": "ela machan!",
+    "expected": "එල මචන්!",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0005",
+    "input": "mama cricket gahanna yanavaa, iita passe aevith naagannavaa.",
+    "expected": "මම cricket ගහන්න යනවා, ඊට පස්සෙ ඇවිත් නාගන්නවා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0006",
+    "input": "api giyaata passedha eyaala aave?",
+    "expected": "අපි ගියාට පස්සෙද එයාල ආවෙ?",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0007",
+    "input": "karuNaakaralaa adha havasata apee gedharata enna puluvandha?",
+    "expected": "කරුණාකරලා අද හවසට අපේ ගෙදරට එන්න පුළුවන්ද?",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0008",
+    "input": "vahaama navathinna!",
+    "expected": "වහාම නවතින්න!",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0009",
+    "input": "adha trip eka yanna inne",
+    "expected": "අද trip එක යන්න ඉන්නේ.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0010",
+    "input": "adha mata office ekee vaeda nisaa enna rae venava godak,e hindha api dinner eka eliyata gihin aragamu.oyaa laeesthi velaa inna mQQ  oyaava ekkaqq yanna ennam.",
+    "expected": "අද මට office එකේ වැඩ නිසා එන්න රැ වෙනව ගොඩක්,එ හින්ද අපි dinner එක එලියට ගිහින් අරගමු.ඔයා ලෑස්ති වෙලා ඉන්න මං  ඔයාව එක්කං යන්න එන්නම්.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0011",
+    "input": "project deadline eka 2026-05-21 kiyalaa document eke mention karalaa thiyenavaa, namuth changes venna puluvan.",
+    "expected": "project deadline එක 2026-05-21 කියලා document එකේ mention කරලා තියෙනවා, නමුත් changes වෙන්න පුළුවන්.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0012",
+    "input": "api 25/12/2025 yamu.",
+    "expected": "අපි 25/12/2025 යමු.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0013",
+    "input": "mama pereedhaa poLata giyaa.",
+    "expected": "මම පෙරේදා පොළට ගියා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0014",
+    "input": "supiri machaqq supirii!!!",
+    "expected": "සුපිරි මචං සුපිරී!!!",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0015",
+    "input": "dhaen ithin api monavadha karannee kiyalaa therenne naehae, poddak hithalaa balala decision ekak ganna ona.",
+    "expected": "දැන් ඉතින් අපි මොනවද කරන්නේ කියලා තෙරෙන්නෙ නැහැ, පොඩ්ඩක් හිතලා බලල decision එකක් ගන්න ඔන.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0016",
+    "input": "adha    api   ofis     gihin     ivara   velaa      gedhara   enakota     harima   vehesayi ,     ee    nisaa    tikak   viveeka   ganna    hithenavaa.",
+    "expected": "අද    අපි   ඔෆිස්     ගිහින්     ඉවර   වෙලා      ගෙදර   එනකොට     හරිම   වෙහෙසයි ,     ඒ    නිසා    ටිකක්   විවේක   ගන්න    හිතෙනවා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0017",
+    "input": "udata gihin balapan.",
+    "expected": "උඩට ගිහින් බලපන්.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0018",
+    "input": "adha api office gihin ivara velaa gedhara enakota harima vehesayi nisaai api tikak nindha ganna hithuva namuth gedhara aapu gaman ammaa kivvaa ehema karanna baene kiyalaa ee hindhaa api podi velavak hithalaa ehema namuth heta aluth vaedak thiyena nisaa api okkoma eka tharaNayakata aava mokadha karannee kiyalaa.",
+    "expected": "අද අපි office ගිහින් ඉවර වෙලා ගෙදර එනකොට හරිම වෙහෙසයි නිසාඉ අපි ටිකක් නින්ද ගන්න හිතුව නමුත් ගෙදර ආපු ගමන් අම්මා කිව්වා එහෙම කරන්න බැනෙ කියලා ඒ හින්දා අපි පොඩි වෙලවක් හිතලා එහෙම නමුත් හෙට අලුත් වැඩක් තියෙන නිසා අපි ඔක්කොම එක තරණයකට ආව මොකද කරන්නේ කියලා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0019",
+    "input": "adha udheema vaessa vahina nisaa api gedharata innayi kiyalaa hithuva namuth pasuva tikak vaessa adu unaata passe amma saha thaththaa kivva mehema inneka hari nae kiyalaa ee hindhaa api okkoma ekathu velaa hithalaa monavadha karannee kiyalaa saakachchaa karala anthima vasayen podi gamanak yanna thiiraNayakata aava.",
+    "expected": "අද උදේම වැස්ස වහින නිසා අපි ගෙදරට ඉන්නයි කියලා හිතුවා, නමුත් පස්සේ ටිකක් වැස්ස අඩු උනාට පස්සේ අම්මා සහ තාත්තා කිව්වා මෙහෙම ඉන්නෙක හරි නැහැ කියලා. ඒ හින්දා අපි ඔක්කොම එකතු වෙලා මොනවද කරන්නෙ කියලා සාකච්ඡා කරලා අන්තිම වශයෙන් පොඩි ගමනක් යන්න තීරණයකට ආවා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0020",
+    "input": "\"meeting eka adha\"",
+    "expected": "\"meeting එක අද\"",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0021",
+    "input": "project deadline eka 2026-05-21 kiyalaa document eke mention karalaa thiyenavaa, namuth changes venna puluvan.",
+    "expected": "project deadline එක 2026-05-21 කියලා document එකේ mention කරලා තියෙනවා, නමුත් changes වෙන්න පුළුවන්.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0022",
+    "input": "mama kavadhavath ehema kiyanne nae",
+    "expected": "මම කවදාවත් එහෙම කියන්නේ නෑ.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0023",
+    "input": "mata help ekak karanna.",
+    "expected": "මට help එකක් කරන්න",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0024",
+    "input": "mata yanna nam hithuve nae, eth oyaagee yaaLuvaa yanava kiva nisaa dhaen yanna hithayi vagee..",
+    "expected": "මට යන්න නම් හිතුවේ නෑ, එත් ඔයාගේ යාළුවා යනවා කිව්ව නිසා දැන් යන්න හිතයි වගේ.",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_Fun_0025",
+    "input": "supiri machaqq supirii!!!",
+    "expected": "සුපිරි මචං සුපිරී!!!",
+    "result": "PASS"
+  },
+  {
+    "id": "Pos_UI_0001",
+    "input": "api gamanak yanna hadhanne.",
+    "expected": "followed by clicking the \"Clear\" button : Both the Singlish input field and the Sinhala output field should become completely empty.",
+    "result": "PASS"
+  },
+  {
+    "id": "Neg_UI_0001",
+    "input": "Leave the input boc empty",
+    "expected": "The \"Copy\" button should be disabled, or a message should appear saying \"Nothing to copy.\"",
+    "result": "PASS"
+  },
+  {
+    "id": "Neg_Fun_0001",
+    "input": "magee vadee hariyta karala dhennna.",
+    "expected": "මගෙ වැඩේ හරියට කරල දෙන්න.",
+    "result": "PASS"
+  },
+  {
+    "id": "Neg_Fun_0002",
+    "input": "amme man sellam kranna yanava.",
+    "expected": "අම්මේ මං සෙල්ලම් කරන්න යනවා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Neg_Fun_0003",
+    "input": "sry mt aththatama tharaha giya.",
+    "expected": "සොරි මට ඇත්තටම තරහ ගියා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Neg_Fun_0004",
+    "input": "mama,,, heta!! ennd???",
+    "expected": "මම,,, හෙට!! එන්නද???",
+    "result": "PASS"
+  },
+  {
+    "id": "Neg_Fun_0005",
+    "input": "mm beeth bivva.",
+    "expected": "මම බෙහෙත් බිව්වා.",
+    "result": "PASS"
+  },
+  {
+    "id": "Neg_Fun_0006",
+    "input": "oya Naeve Naeththan Naanna, apith Nanna hadhanne.",
+    "expected": "ඔයා නෑවෙ නැත්තන් නාන්න, අපිත් නාන්න හදන්නේ.",
+    "result": "PASS"
+  },
+  {
+    "id": "Neg_Fun_0007",
+    "input": "api kama kava.",
+    "expected": "අපි කෑම කෑව.",
+    "result": "PASS"
+  },
+  {
+    "id": "Neg_Fun_0008",
+    "input": "mee dhawas wala watawala thee prasidhDhayi.",
+    "expected": "මේ දවස් වල වටවල තේ ප්‍රසිද්ධයි.",
+    "result": "PASS"
+  },
+  {
+    "id": "Neg_Fun_0009",
+    "input": "pls mta oyge pansal pettiya gnn pluvnd ?",
+    "expected": "ප්ලීස් මට ඔයාගේ පැන්සල් පෙට්ටිය  ගන්න පුළුවන්ද ?",
+    "result": "PASS"
+  },
+  {
+    "id": "Neg_Fun_0010",
+    "input": "mata ganan vlt lakunu thibbe 65 yi.",
+    "expected": "මට ගණන් වලට ලකුණු තිබ්බෙ 65 යි.",
+    "result": "PASS"
+  }
+]
